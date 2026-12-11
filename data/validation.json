@@ -1,0 +1,26 @@
+{
+  "total_pages": 1292,
+  "extracted_pages": 1292,
+  "unique_registrations": 1292,
+  "duplicate_registrations": [],
+  "unreadable_pages": [],
+  "individual_pdfs_created": 1292,
+  "verification_errors": [],
+  "sample_checks": [
+    {
+      "page": 1,
+      "registration": "24132037672",
+      "verified": true
+    },
+    {
+      "page": 2,
+      "registration": "24132037673",
+      "verified": true
+    },
+    {
+      "page": 3,
+      "registration": "24132037674",
+      "verified": true
+    }
+  ]
+}
